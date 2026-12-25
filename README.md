@@ -9,6 +9,16 @@ A small, explainable tagging service for the supplied 300-dish menu dataset.
 - Sends uncertain dishes to a human-review queue. For these rows, the requested tag fields are blank and `needs_review=yes`.
 - Produces `outputs/tags.csv` and `outputs/review_queue.csv`, plus a terminal summary.
 
+## Live demo
+
+Try the deployed Streamlit application: **[Menu Allergen Tagger](https://menu-allergen-tagger.streamlit.app/)**.
+
+The dashboard lets you use the included sample or upload a compatible CSV, inspect automatically tagged dishes and the human-review queue, and download the generated CSV results.
+
+## Source code
+
+[View this project on GitHub](https://github.com/noormalek05/menu-allergen-tagger).
+
 ## Run locally
 ```bash
 python -m pip install -r requirements.txt
