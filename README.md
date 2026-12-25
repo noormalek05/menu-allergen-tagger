@@ -1,5 +1,9 @@
 # Menu Allergen Tagger
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://menu-allergen-tagger.streamlit.app/)
+
+**Live Demo:** https://menu-allergen-tagger.streamlit.app/
+
 A small, explainable tagging service for the supplied 300-dish menu dataset.
 
 ## What it does
