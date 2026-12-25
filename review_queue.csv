@@ -1,0 +1,63 @@
+id,dish_name,restaurant,description,reason
+D-002,Chocolate Cake,The Bake House,,diet clue=veg; allergen composition not sufficiently known
+D-006,Aloo Paratha,Spice Route,Stuffed paratha.,diet clue=veg; allergen composition not sufficiently known
+D-017,Thali of the Day,The Bake House,Changes daily.,dish identity/ingredients are ambiguous
+D-020,Paneer Tikka Roll,Chowpatty Bites,Paneer roll.,diet clue=veg; allergen composition not sufficiently known
+D-021,Veg Club Sandwich,Green Leaf Cafe,"Triple decker sandwich with vegetables, cheese and mayonnaise.",diet clue=veg; allergen composition not sufficiently known
+D-025,Veg Club Sandwich,Green Leaf Cafe,"Triple decker sandwich with vegetables, cheese and mayonnaise.",diet clue=veg; allergen composition not sufficiently known
+D-037,Eggless Chocolate Cake,The Bake House,"Chocolate cake, no egg.",diet clue=egg; allergen composition not sufficiently known
+D-040,Dessert of the Day,The Bake House,,diet clue=veg; allergen composition not sufficiently known
+D-041,Grandma's Recipe,Chowpatty Bites,A family favourite.,dish identity/ingredients are ambiguous
+D-043,Golgappe,Chowpatty Bites,"Crisp semolina puris with spiced water, potato and chickpeas.",diet clue=veg; allergen composition not sufficiently known
+D-044,Aloo Paratha,Punjab Grill House,,diet clue=veg; allergen composition not sufficiently known
+D-052,Sizzler of the Week,Chowpatty Bites,,dish identity/ingredients are ambiguous
+D-060,Combo Meal 3,Udupi Corner,"Main, rice and a dessert.",diet clue=veg; allergen composition not sufficiently known
+D-078,Dahi Puri,Chowpatty Bites,Chaat.,dish identity/ingredients are ambiguous
+D-080,Today's Soup,Spice Route,Ask your server.,diet clue=veg; allergen composition not sufficiently known
+D-081,Monsoon Special,Udupi Corner,Seasonal dish.,dish identity/ingredients are ambiguous
+D-082,Veg Club Sandwich,Green Leaf Cafe,,diet clue=veg; allergen composition not sufficiently known
+D-085,Eggless Chocolate Cake,The Bake House,Eggless sponge with chocolate ganache.,diet clue=veg; allergen composition not sufficiently known
+D-088,Party Platter,Spice Route,Serves four.,dish identity/ingredients are ambiguous
+D-093,Chef's Special Curry,Punjab Grill House,,dish identity/ingredients are ambiguous
+D-102,Dahi Puri,Chowpatty Bites,"Puris filled with potato, curd and chutneys, topped with sev.",diet clue=veg; allergen composition not sufficiently known
+D-104,Veg Burger,Green Leaf Cafe,Classic burger.,diet clue=veg; allergen composition not sufficiently known
+D-123,Veg Biryani,Punjab Grill House,Dum cooked rice with vegetables.,diet clue=veg; allergen composition not sufficiently known
+D-124,Aloo Paratha,Punjab Grill House,Stuffed paratha.,diet clue=veg; allergen composition not sufficiently known
+D-130,Veg Biryani,Spice Route,Dum cooked rice with vegetables.,diet clue=veg; allergen composition not sufficiently known
+D-135,Veg Biryani,Punjab Grill House,Dum cooked rice with vegetables.,diet clue=veg; allergen composition not sufficiently known
+D-142,Walnut Brownie,The Bake House,,dish identity/ingredients are ambiguous
+D-143,Paneer Tikka Roll,Chowpatty Bites,Paneer roll.,diet clue=veg; allergen composition not sufficiently known
+D-152,Eggless Chocolate Cake,The Bake House,"Chocolate cake, no egg.",diet clue=egg; allergen composition not sufficiently known
+D-161,Pesto Pasta,Green Leaf Cafe,Pasta in green sauce.,diet clue=veg; allergen composition not sufficiently known
+D-171,Veg Biryani,Punjab Grill House,"Basmati rice layered with vegetables, saffron, fried onions, cashews and ghee.",diet clue=veg; allergen composition not sufficiently known
+D-173,Special Rice,Chowpatty Bites,,diet clue=veg; allergen composition not sufficiently known
+D-174,Veg Club Sandwich,Green Leaf Cafe,Club sandwich.,diet clue=veg; allergen composition not sufficiently known
+D-178,Chocolate Truffle Cake,Green Leaf Cafe,Rich chocolate cake.,diet clue=veg; allergen composition not sufficiently known
+D-180,Red Velvet Pastry,The Bake House,Red velvet.,dish identity/ingredients are ambiguous
+D-192,Alfredo Pasta,Green Leaf Cafe,White sauce pasta.,diet clue=veg; allergen composition not sufficiently known
+D-206,Paneer Tikka Roll,Chowpatty Bites,Grilled paneer tikka in a wheat roti with mint mayo.,diet clue=veg; allergen composition not sufficiently known
+D-207,Eggless Chocolate Cake,The Bake House,"Chocolate cake, no egg.",diet clue=egg; allergen composition not sufficiently known
+D-210,Aloo Paratha,Spice Route,Stuffed paratha.,diet clue=veg; allergen composition not sufficiently known
+D-212,Pani Puri,Chowpatty Bites,Six pieces.,dish identity/ingredients are ambiguous
+D-216,Coleslaw,Green Leaf Cafe,Creamy slaw.,dish identity/ingredients are ambiguous
+D-218,Chocolate Cake,Green Leaf Cafe,Rich chocolate cake.,diet clue=veg; allergen composition not sufficiently known
+D-219,Golgappe,Chowpatty Bites,Six pieces.,dish identity/ingredients are ambiguous
+D-222,Veg Burger,Green Leaf Cafe,,diet clue=veg; allergen composition not sufficiently known
+D-227,Chocolate Cake,The Bake House,Layered sponge with dark chocolate ganache.,diet clue=veg; allergen composition not sufficiently known
+D-231,Chocolate Truffle Cake,Green Leaf Cafe,Rich chocolate cake.,diet clue=veg; allergen composition not sufficiently known
+D-232,Aloo Paratha,Spice Route,Stuffed paratha.,diet clue=veg; allergen composition not sufficiently known
+D-239,House Special Biryani,Udupi Corner,Our secret recipe.,dish identity/ingredients are ambiguous
+D-250,Veg Burger,Green Leaf Cafe,"Potato and pea patty in a bun with mayo, lettuce and a cheese slice.",diet clue=veg; allergen composition not sufficiently known
+D-252,Subz Biryani,Spice Route,Dum cooked rice with vegetables.,diet clue=veg; allergen composition not sufficiently known
+D-263,Red Velvet Pastry,The Bake House,Red velvet.,dish identity/ingredients are ambiguous
+D-268,Mixed Starter Platter,Spice Route,Assorted starters for two.,dish identity/ingredients are ambiguous
+D-271,Dahi Puri,Chowpatty Bites,"Puris filled with potato, curd and chutneys, topped with sev.",diet clue=veg; allergen composition not sufficiently known
+D-273,Paneer Tikka Roll,Chowpatty Bites,Paneer roll.,diet clue=veg; allergen composition not sufficiently known
+D-283,Red Velvet Pastry,The Bake House,Red velvet.,dish identity/ingredients are ambiguous
+D-286,Pesto Pasta,Green Leaf Cafe,Pasta in green sauce.,diet clue=veg; allergen composition not sufficiently known
+D-288,Veg Club Sandwich,Green Leaf Cafe,Club sandwich.,diet clue=veg; allergen composition not sufficiently known
+D-293,Paneer Tikka Roll,Chowpatty Bites,Paneer roll.,diet clue=veg; allergen composition not sufficiently known
+D-295,Eggless Chocolate Cake,The Bake House,"Chocolate cake, no egg.",diet clue=egg; allergen composition not sufficiently known
+D-297,Coleslaw,Green Leaf Cafe,,dish identity/ingredients are ambiguous
+D-299,Pesto Pasta,Green Leaf Cafe,Penne in basil pesto with parmesan and pine nuts.,diet clue=veg; allergen composition not sufficiently known
+D-300,Cream of Mushroom Soup,Green Leaf Cafe,Creamy soup.,diet clue=veg; allergen composition not sufficiently known
